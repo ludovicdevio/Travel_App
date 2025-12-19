@@ -18,7 +18,7 @@
           }
         }
       },
-      "bundleIdentifier": "com.hesrondev.MyFirstApp"
+      "bundleIdentifier": "com.ludovicmoyo.MyFirstApp"
     },
     "android": {
       "adaptiveIcon": {
@@ -29,7 +29,7 @@
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
-      "package": "com.hesrondev.MyFirstApp"
+      "package": "com.ludovicmoyo.MyFirstApp"
     },
     "web": {
       "output": "static",
